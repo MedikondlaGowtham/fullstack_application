@@ -1,0 +1,12 @@
+<h2>User Submission</h2>
+<input type="text" [(ngModel)]="name" placeholder="Name" />
+<input type="number" [(ngModel)]="age" placeholder="Age" />
+<button (click)="postData()">Submit</button>
+
+
+<ul>
+  <button (click)="fetchData()">Get Users</button>
+  <li *ngFor="let user of users">
+    {{ user.name }} — {{ user.age }} years
+  </li>
+</ul>
